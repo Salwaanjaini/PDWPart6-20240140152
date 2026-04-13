@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- FONT AESTHETIC -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+
+  <title>Dunia Kucing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <h1>Dunia Kucing</h1>
+  <p>Tempat lucu untuk menikmati kucing gemas 🐱✨</p>
+</header>
+
+<div class="container">
+
+  <!-- SLIDER FOTO -->
+  <section class="card">
+    <h2>🐾 Galeri Kucing</h2>
+
+    <div class="slider">
+      <img src="abu.jpg" class="slide active">
+      <img src="leo.jpeg" class="slide">
+      <img src="sasa.jpeg" class="slide">
+
+      <button id="prev">❮</button>
+      <button id="next">❯</button>
+    </div>
+
+    <!-- DESKRIPSI -->
+    <div class="desc">
+      <p id="descText">Abu si manis, kucing kalem yang suka tidur 😴</p>
+    </div>
+  </section>
+
+  <!-- VIDEO -->
+  <section class="card">
+    <h2>🎥 Video Kucing</h2>
+    <video controls>
+      <source src="vidiokucing.mp4" type="video/mp4">
+    </video>
+  </section>
+
+  <!-- AUDIO -->
+  <section class="card">
+    <h2>🎵 Suara Kucing</h2>
+    <audio controls>
+      <source src="lagukucing.mp3" type="audio/mpeg">
+    </audio>
+  </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
